@@ -1,0 +1,1 @@
+print('Preparation for home work.')
